@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Database3/Database3.sqlproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
